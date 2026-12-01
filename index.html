@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="es-CO">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Libardo Bautista · CV</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Sofia+Sans+Condensed:wght@600;800&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: executive dossier for a senior public-management profile; sober, exact, confident
+   IDEA a board-level annual report: dark institutional cover, then a ruled ledger of the career
+   PICTURE a true-scale 2006–2026 timeline in four lanes; the chosen lens lights its lanes
+   COLOUR midnight navy cover, white pages, burgundy as the single accent, steel blue, slate and deep teal for lanes
+   TYPE Sofia Sans Condensed 800 for titles and figures + Instrument Sans for text
+   LAYOUT navy cover with name, title, contact and lens switch; timeline full width; ledger in two columns; phone stacks */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0d121a);--ink:light-dark(#141a22,#edf0f4);--mute:light-dark(#566170,#a7b1bf);--line:light-dark(#e2e5ea,#283240);--soft:light-dark(#f3f5f8,#151c26);--cover:light-dark(#12223a,#09121f);--cink:#f2f4f8;--cmute:#b8c3d3;--g:light-dark(#284a78,#86a9da);--s:light-dark(#5f6f86,#a3b2c6);--d:light-dark(#8a1c2b,#e2808e);--t:light-dark(#22686c,#6cc0c3);--acc:var(--d)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:24px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Instrument Sans",system-ui,sans-serif;overflow-x:clip}
+.band{padding-block:clamp(28px,4vw,56px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+h1,h2,h3,.fig-n{font-family:"Sofia Sans Condensed","Arial Narrow",sans-serif;letter-spacing:-.02em;line-height:1.05;margin:0}
+h1{font-size:clamp(38px,6vw,60px);font-weight:800;text-wrap:balance}
+h2{font-size:clamp(28px,3.4vw,40px);font-weight:800;margin-bottom:18px;text-wrap:balance}
+h3{font-size:21px;font-weight:600}
+p{margin:0 0 12px}
+a{color:inherit}
+.cover{background:var(--cover);color:var(--cink);border-bottom:6px solid var(--d)}
+.top{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:24px 48px;align-items:end}
+.titles{font-size:18px;color:var(--cmute);margin-top:12px;max-width:52ch}
+.titles b{color:var(--cink);font-weight:600}
+.contact{display:flex;flex-wrap:wrap;gap:6px 22px;margin-top:18px;font-size:15px}
+.contact a,.contact span{color:var(--cink);text-decoration:none;white-space:nowrap}
+.contact a:hover{text-decoration:underline}
+.contact small{color:var(--cmute);font-size:14px;margin-right:6px}
+.lens-l{font-size:14px;color:var(--cmute);margin-bottom:8px}
+.lens{display:flex;flex-wrap:wrap;gap:8px}
+.lens a{flex:1 1 auto;text-align:center;min-height:44px;display:flex;align-items:center;justify-content:center;padding:8px 16px;border:1.5px solid #ffffff40;border-radius:6px;color:var(--cink);text-decoration:none;font-weight:600;font-size:15px;transition:background .2s,color .2s}
+.lens a:hover{border-color:#fff}
+.lens a:focus-visible,button:focus-visible{outline:3px solid #fff;outline-offset:2px}
+.lens a[aria-current=true]{background:#fff;border-color:#fff;color:#12223a}
+.figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(9.5em,1fr));border-top:1px solid #ffffff35;margin-top:30px}
+.figs div{padding:14px 16px 2px 0;border-right:1px solid #ffffff25}
+.figs div:last-child{border-right:0}
+.fig-n{font-size:clamp(40px,5vw,58px);font-weight:800;display:block;white-space:nowrap}
+.figs small{font-size:14px;color:var(--cmute);display:block;line-height:1.35}
+.axis,.lane{display:grid;grid-template-columns:10.5em minmax(0,1fr);gap:12px;align-items:center}
+.lane{padding:8px 0;border-top:1px solid var(--line);transition:opacity .25s}
+.lane.off .seg{opacity:.3}.lane.off b,.lane.off .leg{color:var(--mute)}
+.leg{grid-column:2;display:flex;flex-wrap:wrap;gap:2px 16px;font-size:14px;line-height:1.4}
+.leg span{white-space:nowrap}
+.leg i{display:inline-block;width:9px;height:9px;border-radius:2px;background:var(--c);margin-right:6px;vertical-align:1px}
+.leg em{font-style:normal;color:var(--mute);margin-left:4px}
+.lane b{font-weight:600;font-size:15px;line-height:1.25}
+.track{position:relative;height:30px}
+.seg{position:absolute;top:5px;height:20px;min-width:6px;border-radius:3px;background:var(--c);box-shadow:inset 0 0 0 1px var(--bg)}
+.seg.pt{width:12px;height:12px;top:9px;border-radius:50%}
+.ticks{position:relative;height:22px;font-size:13px;color:var(--mute)}
+.ticks span{position:absolute;transform:translateX(-50%)}
+.ticks span:first-child{transform:none}
+.tl-note{font-size:14px;color:var(--mute);margin-top:10px}
+.sum{background:var(--soft);border-left:6px solid var(--acc)}
+.sum .wrap{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px 32px;align-items:start}
+.sum p{font-size:18px;max-width:72ch;margin:0}
+button{font:inherit;font-weight:600;min-height:44px;padding:8px 18px;border-radius:6px;border:1.5px solid var(--ink);background:var(--bg);color:var(--ink);cursor:pointer}
+button:hover{background:var(--ink);color:var(--bg)}
+button:focus-visible{outline-color:var(--acc)}
+.cols{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);gap:48px}
+.job{display:grid;grid-template-columns:8.5em minmax(0,1fr);gap:4px 18px;padding:16px 0;border-top:1px solid var(--line);transition:opacity .25s}
+.job.dim{opacity:.5}
+.job .when{font-weight:600;font-size:14px;line-height:1.35}
+.job .org{color:var(--mute);font-size:15px;margin:3px 0 6px}
+.job ul{margin:0;padding-left:18px}
+.job li{margin-bottom:4px}
+.tag{display:inline-block;font-size:13px;font-weight:600;padding:1px 8px;border-radius:3px;color:#fff;background:var(--c);margin:8px 4px 0 0}
+.skills{display:flex;flex-wrap:wrap;gap:8px}
+.skills span{padding:6px 12px;border-radius:4px;background:var(--soft);font-size:15px;border:1px solid var(--line);transition:background .25s,color .25s}
+.skills span.hot{background:var(--acc);color:#fff;border-color:var(--acc)}
+.edu div{padding:12px 0;border-top:1px solid var(--line)}
+.edu b{display:block}
+.edu span{color:var(--mute);font-size:15px;display:block}
+.edu em{font-style:normal;font-weight:600;font-size:13px;color:#fff;background:var(--t);padding:1px 8px;border-radius:3px;margin-left:6px;white-space:nowrap}
+.cert{list-style:none;margin:0;padding:0}
+.cert li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:12px;padding:8px 0;border-top:1px solid var(--line);font-size:15px}
+.cert li span:last-child{color:var(--mute);white-space:nowrap}
+.port{background:var(--cover);color:var(--cink)}
+.port .m{color:var(--cmute);max-width:70ch}
+.route{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:0;margin:26px 0 8px;counter-reset:st}
+.st{position:relative;padding:18px 14px 16px;border-top:4px solid #ffffff30}
+.st::before{content:"";position:absolute;top:-10px;left:14px;width:16px;height:16px;border-radius:50%;background:var(--cover);border:3px solid #fff}
+.st.on{border-top-color:#fff}
+.st h3{font-size:18px;margin-bottom:6px}
+.st p{font-size:14px;color:var(--cmute);margin:0 0 8px}
+.st .app{font-size:14px;font-weight:600;display:block}
+.st .app i{font-style:normal;font-weight:400;color:var(--cmute)}
+.trans{border:1px solid #ffffff30;border-radius:6px;padding:12px 16px;font-size:15px;margin-top:8px}
+.ready{display:grid;grid-template-columns:repeat(auto-fit,minmax(16em,1fr));gap:12px;margin-top:22px}
+.card{border:1px solid #ffffff2e;border-radius:6px;padding:16px;background:#ffffff08}
+.card h3{font-size:20px;margin-bottom:6px}
+.card p{font-size:14px;color:var(--cmute);margin:0 0 8px}
+.card .tech{font-size:13px;color:var(--cink)}
+.badge{display:inline-block;font-size:13px;font-weight:600;padding:2px 10px;border-radius:3px;background:#fff;color:#12223a;margin-bottom:8px}
+.badge.p{background:transparent;color:var(--cink);border:1px solid #ffffff60}
+.port h2.sub{font-size:28px;margin-top:44px}
+details{margin-top:28px;border-top:1px solid #ffffff30;padding-top:14px}
+summary{cursor:pointer;font-weight:600;min-height:44px;display:flex;align-items:center}
+.others{list-style:none;margin:8px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(18em,1fr));gap:4px 24px}
+.others li{padding:8px 0;border-top:1px solid #ffffff20;font-size:15px}
+.others li span{display:block;color:var(--cmute);font-size:14px}
+footer{font-size:14px;color:var(--mute)}
+footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between}
+.toast{position:fixed;bottom:20px;left:50%;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:10px 18px;border-radius:6px;font-size:15px;opacity:0;pointer-events:none;transition:opacity .2s}
+.toast.on{opacity:1}
+@media(max-width:900px){.top,.cols{grid-template-columns:minmax(0,1fr)}.route{grid-template-columns:minmax(0,1fr)}.st{border-top:0;border-left:4px solid #ffffff30;padding:4px 0 16px 22px}.st.on{border-left-color:#fff}.st::before{top:4px;left:-10px}}
+@media(max-width:600px){.axis,.lane{grid-template-columns:minmax(0,1fr);gap:2px}.axis>span:first-child{display:none}.leg{grid-column:1}.ticks span:nth-child(even){display:none}.job{grid-template-columns:minmax(0,1fr)}.sum .wrap{grid-template-columns:minmax(0,1fr)}.contact a,.contact span{white-space:normal}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body data-lens="gestion">
+
+<header class="band cover">
+  <div class="wrap">
+    <div class="top">
+      <div>
+        <h1>Libardo Hover Bautista Bautista</h1>
+        <p class="titles"><b>Economista</b> · <b>Especialista en Gestión Pública</b> (UIS) · <b>Tecnólogo en Análisis y Desarrollo de Software</b> (SENA, título en trámite)</p>
+        <div class="contact">
+          <span><small>Correo</small><a href="mailto:bautistalibardo28@gmail.com">bautistalibardo28@gmail.com</a></span>
+          <span><small>Celular</small><a href="tel:+573216977076">+57 321 697 7076</a></span>
+          <span><small>Ubicación</small>Santander, Colombia</span>
+        </div>
+      </div>
+      <nav aria-label="Enfoque de la hoja de vida">
+        <div class="lens-l">Ver la trayectoria con enfoque en</div>
+        <div class="lens" id="lens">
+          <a href="#gestion" data-k="gestion">Gestión pública</a>
+          <a href="#docencia" data-k="docencia">Docencia e investigación</a>
+          <a href="#tecnologia" data-k="tecnologia">Tecnología e IA</a>
+        </div>
+      </nav>
+    </div>
+    <div class="figs">
+      <div><span class="fig-n">18+</span><small>años en proyectos sociales, culturales y territoriales</small></div>
+      <div><span class="fig-n">74</span><small>contratos y convenios ejecutados en Fundación Brazo Social (2008–2015)</small></div>
+      <div><span class="fig-n">21</span><small>aplicaciones web propias; 7 listas para despliegue</small></div>
+      <div><span class="fig-n">1.800+</span><small>horas de formación complementaria certificada</small></div>
+    </div>
+  </div>
+</header>
+
+<section class="band" aria-label="Línea de tiempo de la trayectoria">
+  <div class="wrap">
+    <h2>Trayectoria 2006–2026</h2>
+    <div class="axis"><span></span><div class="ticks" id="ticks"></div></div>
+    <div id="lanes"></div>
+    <p class="tl-note">Escala real por fechas de contrato. Los puntos marcan hitos cortos; el detalle está en la experiencia.</p>
+  </div>
+</section>
+
+<section class="band sum" aria-live="polite" style="padding-block:28px">
+  <div class="wrap">
+    <p id="summary"></p>
+    <button type="button" id="copy">Copiar perfil</button>
+  </div>
+</section>
+
+<main class="band">
+  <div class="wrap cols">
+    <section>
+      <h2>Experiencia</h2>
+      <div id="jobs"></div>
+    </section>
+    <aside>
+      <h2>Formación académica</h2>
+      <div class="edu">
+        <div><b>Tecnólogo en Análisis y Desarrollo de Software <em>Título en trámite</em></b><span>SENA, Centro de Comercio, Regional Antioquia · virtual · 2023–2026</span><span>Etapa productiva aprobada (Proyecto de I+D+i, SENNOVA), 5 de agosto a 30 de noviembre de 2026</span></div>
+        <div><b>Especialista en Gestión Pública</b><span>Universidad Industrial de Santander (UIS) · 2009</span></div>
+        <div><b>Economista</b><span>Universidad Industrial de Santander (UIS) · 2004</span></div>
+      </div>
+      <h2 style="margin-top:40px">Competencias</h2>
+      <div class="skills" id="skills"></div>
+      <h2 style="margin-top:40px">Formación complementaria</h2>
+      <ul class="cert" id="cert"></ul>
+      <p style="font-size:14px;color:var(--mute);margin-top:10px">Más de 1.800 horas certificadas. Inglés: English Discoveries, Básico I a Intermedio II, SENA (2009).</p>
+    </aside>
+  </div>
+</main>
+
+<section class="band port" id="portafolio">
+  <div class="wrap">
+    <h2>Ecosistema de Integridad Pública Territorial</h2>
+    <p class="m">Propuesta que articula nueve aplicaciones propias en el ciclo de la gestión pública para reducir riesgos de corrupción, de la idea de proyecto a la rendición de cuentas. Cada etapa deja un registro trazable que alimenta a la siguiente.</p>
+    <div class="route" id="route"></div>
+    <div class="trans"><b>Transversal, capacidades:</b> CPIENSA Academy IA forma a servidores, veedores y ciudadanía en datos e IA aplicada al control social. <i style="font-style:normal;color:var(--cmute)">Lista para despliegue.</i></div>
+
+    <h2 class="sub">Aplicaciones listas para despliegue</h2>
+    <p class="m">Compilan sin errores, tienen dependencias fijadas y cuentan con base de datos, contenedor Docker o pruebas automatizadas.</p>
+    <div class="ready" id="ready"></div>
+
+    <details>
+      <summary>Otros desarrollos en curso (8)</summary>
+      <ul class="others" id="others"></ul>
+    </details>
+  </div>
+</section>
+
+<footer class="band" style="padding-block:24px">
+  <div class="wrap">
+    <span>Libardo Hover Bautista Bautista · bautistalibardo28@gmail.com · +57 321 697 7076</span>
+    <span>Hoja de vida 2026 · soportes disponibles a solicitud</span>
+  </div>
+</footer>
+<div class="toast" id="toast" role="status"></div>
+
+<script>
+{
+const Y0=2006,Y1=2027;
+const lanes=[
+  {n:'Gestión pública y proyectos',c:'var(--g)',on:['gestion'],items:[
+    {a:2006,b:2008,t:'Gobernación de Santander',y:'2006–2007'},
+    {a:2008.2,b:2015.55,t:'Fundación Brazo Social',y:'2008–2015'},
+    {a:2020.55,b:2020.97,t:'FORCAP',y:'2020'},
+    {a:2021.42,b:2021.92,t:'Secretaría de Cultura',y:'2021'},
+    {a:2022.05,b:2022.88,t:'Concejo de Barrancabermeja',y:'2022'}]},
+  {n:'Programas sociales',c:'var(--s)',on:['gestion','docencia'],items:[
+    {a:2012.2,b:2017.62,t:'Fundación Región Siglo XXI',y:'2012–2017'}]},
+  {n:'Docencia e investigación',c:'var(--d)',on:['docencia'],items:[
+    {a:2016.08,b:2019.08,t:'Instituto Montessori',y:'2016–2019'},
+    {a:2023.12,b:2023.91,t:'CPIENSA+ · CLUPCREA',y:'2023'}]},
+  {n:'Tecnología e IA',c:'var(--t)',on:['tecnologia'],items:[
+    {a:2021.5,pt:1,t:'Misión TIC 2022 · 800 h',y:'2021'},
+    {a:2023.37,b:2026.92,t:'Tecnología ADSO · SENA',y:'2023–2026'}]}
+];
+const jobs=[
+  {k:'tecnologia',also:'docencia',when:'05/08/2026 – 30/11/2026',role:'Aprendiz investigador, Proyecto de I+D+i (etapa productiva)',org:'SENA, Centro de Comercio, Regional Antioquia · SENNOVA, Semillero ICI',pts:['Desarrolló AFRONEXIA, prototipo de sistema de información web con IA que integra gestión cultural y turística, participación de usuarios, georreferenciación y analítica de datos.','Elaboró el informe de vigilancia tecnológica sobre IA en turismo cultural y comunitario.','Preparó póster de resultados e informe final, y sustentó la investigación.']},
+  {k:'docencia',when:'15/02/2023 – 30/11/2023',role:'Docente de Investigación',org:'Corporación Étnica Educativa CPIENSA+ · programa CLUPCREA, Barrancabermeja',pts:['Fortaleció vocaciones científicas de niños, adolescentes y jóvenes afrodescendientes en el marco de la transición energética.','Dirigió talleres de construcción de dispositivos y maquetas con energía renovable.']},
+  {k:'gestion',when:'19/01/2022 – 18/11/2022',role:'Economista Especializado, asesor administrativo y financiero',org:'Concejo Municipal de Barrancabermeja',pts:['Elaboró con todas las dependencias el anteproyecto de presupuesto 2023.','Articuló el Plan Anual de Adquisiciones 2022 con el plan de acción para la vigencia 2023.']},
+  {k:'gestion',when:'30/10/2021 – 29/12/2021',role:'Unidad de Apoyo Normativo II',org:'Concejo Municipal de Barrancabermeja',pts:['Asesoría técnica en proyectos de acuerdo y ponencias; conceptos y elementos para formular, ejecutar y controlar planes y proyectos.']},
+  {k:'gestion',when:'Junio 2021 · 6 meses',role:'Economista Especializado, sector cultural y creativo',org:'Distrito de Barrancabermeja · Secretaría de Cultura, Turismo y Patrimonio',pts:['Caracterizó la composición del sector cultural y creativo del Distrito.']},
+  {k:'gestion',when:'21/07/2020 – 20/12/2020',role:'Economista Especializado',org:'FORCAP · Alcaldía Distrital de Barrancabermeja',pts:['Apoyó el área económica del fondo de fomento, capacitación y crédito del Distrito.']},
+  {k:'docencia',also:'tecnologia',when:'01/02/2016 – 01/02/2019',role:'Docente de Informática y Sistemas, proyectos de investigación',org:'Instituto de Capacitación Montessori, Bucaramanga',pts:['Docente del área de Informática y Sistemas de Computación.','Orientó a estudiantes en proyectos de investigación en ciencia, tecnología e innovación.']},
+  {k:'gestion',also:'docencia',when:'17/03/2012 – 16/08/2017',role:'Coordinador y Capacitador de programas sociales',org:'Fundación Región Siglo XXI, Floridablanca',pts:['Diseñó y aplicó «Semilleros de Convivencia y Paz» para prevenir el maltrato infantil en Suaita, Charalá, Mogotes, El Playón, Barichara y Molagavita (2013–2014).','Coordinó alternativas ocupacionales para población desplazada en Girón, Bucaramanga y Lebrija (2012).']},
+  {k:'gestion',when:'17/03/2008 – 16/07/2015',role:'Administrador, Formulador y Coordinador de Proyectos',org:'Fundación Brazo Social, Bucaramanga',pts:['74 contratos y convenios ejecutados con la Gobernación de Santander y municipios de Santander, Norte de Santander, Bolívar y Córdoba.','Asistencia técnica y financiera en los expedientes territoriales de Oiba y Guadalupe; estratificación rural de Curití; diagnóstico del acueducto de La Apartada (Córdoba).']},
+  {k:'gestion',when:'24/07/2008 – 23/09/2008',role:'Profesional de apoyo en planeación de proyectos',org:'Corporación Autónoma Regional de Santander (CAS)',pts:['Apoyó la planeación, formulación y seguimiento de proyectos de la Corporación.']},
+  {k:'gestion',when:'Mayo – julio 2008',role:'Economista, formulador de plan municipal',org:'Municipio de Encino · Secretaría de Salud',pts:['Formuló el Plan de Seguridad Alimentaria y Nutricional 2008–2020, recibido a satisfacción.']},
+  {k:'gestion',when:'2006 – 2007',role:'Profesional Universitario',org:'Gobernación de Santander · Secretaría de Salud Departamental',pts:['Revisó y evaluó planes locales de salud y la capacidad de gestión de los municipios.','Asesoría, vigilancia y control en participación social del SGSSS a municipios, IPS, ESE y EPS.']}
+];
+const skills=[
+  ['Formulación y evaluación de proyectos','gestion'],['MGA y estándares PMI','gestion'],['Presupuesto público','gestion'],['Planeación territorial','gestion'],['Diseño de indicadores','gestion'],['Consulta previa','gestion'],
+  ['Aprendizaje basado en proyectos','docencia'],['Semilleros de investigación','docencia'],['Trabajo con comunidades étnicas y rurales','docencia'],
+  ['React y TypeScript','tecnologia'],['Node.js / Express','tecnologia'],['PostgreSQL y Supabase','tecnologia'],['Docker','tecnologia'],['IA generativa','tecnologia'],['Python y Java','tecnologia'],['Power BI y análisis de datos','tecnologia'],['Vigilancia tecnológica','tecnologia']
+];
+const certs=[
+  ['Misión TIC 2022 · MinTIC – UIS','800 h · 2021'],
+  ['Bootcamp de IA, nivel intermedio · MinTIC – ANDES','159 h · 2026'],
+  ['Bootcamp de IA, nivel básico · MinTIC – ANDES','159 h · 2024'],
+  ['Diplomado Consulta Previa · MinInterior – Univalle','120 h · 2026'],
+  ['Nanogrado Turismo, Gastronomía y Hotelería 4.0','230 h · 2025'],
+  ['Diseño y Construcción de Indicadores · DANE','30 h · 2025'],
+  ['Vigilancia Estratégica e Inteligencia Organizacional · SENA','40 h · 2026'],
+  ['Gerencia Estratégica de Proyectos, estándares PMI','16 h · 2021'],
+  ['MasterClass Metodología General Ajustada (MGA)','2024']
+];
+const route=[
+  ['Planeación y priorización','Priorización discrecional o costos inflados desde la formulación.',[['NexoProyectos+','banco de proyectos con evaluación multicriterio'],['AgroFin','prefactibilidad con MGA, DNP y FINAGRO']],'Prototipo funcional'],
+  ['Metas e indicadores','Metas no medibles e indicadores ajustados.',[['Indicia IA','diseño, validación y monitoreo de indicadores']],'Prototipo funcional'],
+  ['Contratación','Pliegos a la medida y pocos oferentes.',[['Motor de Licitaciones 2.0','análisis de pliegos de SECOP II, PAE Radar y Food Radar'],['Convoca IA','radar de convocatorias']],'Prototipo funcional, datos de ejemplo'],
+  ['Ejecución y evidencias','Pagos sin evidencia de ejecución.',[['Nexo Territorial IA','evidencias verificables e integridad']],'Prototipo funcional'],
+  ['Rendición de cuentas','Información opaca para la ciudadanía.',[['Dashboard de Rendición de Cuentas','presupuesto, metas y trazabilidad'],['Consultivo Afro Santander IA','participación de comunidades étnicas']],'Dashboard: prototipo · Consultivo: listo']
+];
+const ready=[
+  ['AFRONEXIA v2','Oferta cultural y turística afrodescendiente de Barrancabermeja con mapa georreferenciado. Repositorio SENA.','React, Leaflet, backend y base de datos'],
+  ['AFRONEXIA VT Intelligence','Tablero de vigilancia tecnológica del proyecto, con búsqueda semántica.','React, TypeScript, PostgreSQL con embeddings, Docker'],
+  ['INVENTIA','Agente de compras para tiendas de abarrotes con ABC-XYZ, punto de reorden y lote económico.','React, TypeScript, Express, PostgreSQL, CI'],
+  ['Consultivo Afro Santander IA','Ecosistema para la Comisión Consultiva Departamental de comunidades negras, afrocolombianas, raizales y palenqueras.','React, TypeScript, Express, Docker'],
+  ['CPIENSA Academy IA','Plataforma académica multiinstitución con LMS, AI Hub y Prompt Lab.','React, TypeScript, Express, Docker'],
+  ['CLUPCREA Academy IA','Plataforma STEAM gamificada con tutor de IA.','React, Express, PostgreSQL, pruebas automatizadas'],
+  ['Camino Vivo','Microaplicaciones de formación bíblica.','React, Supabase, pruebas unitarias y de extremo a extremo']
+];
+const others=[
+  ['AgroScan IA','Diagnóstico fitosanitario por visión con IA · prototipo funcional'],
+  ['Marketplace Agro','Mercado digital agropecuario · prototipo'],
+  ['CLUPCREA Agro','Escuela lúdica agropecuaria · prototipo'],
+  ['CLUPCREA Aula Virtual','Energías renovables y transición energética · prototipo funcional'],
+  ['CPIENSA+ Agro Investor Room','Sala de inversionistas · prototipo funcional'],
+  ['Conecta Global IA Colombia','Inteligencia territorial · en desarrollo'],
+  ['Mi Par','Recorridos con códigos QR · funcional, con pruebas'],
+  ['Exploradores de la Palabra','Formación bíblica para niños · en desarrollo']
+];
+const sums={
+  gestion:'Economista y especialista en Gestión Pública (UIS) con más de 18 años en formulación, gestión y evaluación de proyectos sociales, culturales y de desarrollo territorial en Santander. Ha trabajado con la Gobernación de Santander, el Concejo y el Distrito de Barrancabermeja en presupuesto público, Plan Anual de Adquisiciones, planes sectoriales y caracterización del sector cultural. Como administrador, formulador y coordinador en Fundación Brazo Social participó en la ejecución de 74 contratos y convenios (2008–2015).',
+  docencia:'Economista y especialista en Gestión Pública (UIS) con experiencia en docencia, investigación y formación de comunidades. Fue docente de Informática y Sistemas en el Instituto de Capacitación Montessori (2016–2019) y docente de investigación en CPIENSA+ (CLUPCREA, 2023), con talleres de energías renovables para jóvenes afrodescendientes. Diseñó y aplicó «Semilleros de Convivencia y Paz» en seis municipios de Santander.',
+  tecnologia:'Economista y Tecnólogo en Análisis y Desarrollo de Software del SENA (etapa productiva aprobada, título en trámite) que integra la gestión pública con el desarrollo web con IA. En el Semillero ICI de SENNOVA desarrolló el prototipo AFRONEXIA y su informe de vigilancia tecnológica. Es autor de 21 aplicaciones web propias en React, TypeScript, Node.js y PostgreSQL, siete listas para despliegue, y de la propuesta de Ecosistema de Integridad Pública Territorial.'
+};
+const pc=y=>(y-Y0)/(Y1-Y0)*100;
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const col={gestion:'var(--g)',docencia:'var(--d)',tecnologia:'var(--t)'};
+const nm={gestion:'Gestión pública',docencia:'Docencia',tecnologia:'Tecnología'};
+const $=id=>document.getElementById(id);
+
+$('ticks').innerHTML=[2006,2008,2010,2012,2014,2016,2018,2020,2022,2024,2026].map(y=>`<span style="left:${pc(y).toFixed(2)}%">${y}</span>`).join('');
+$('cert').innerHTML=certs.map(c=>`<li><span>${esc(c[0])}</span><span>${esc(c[1])}</span></li>`).join('');
+$('route').innerHTML=route.map(r=>`<div class="st on"><h3>${esc(r[0])}</h3><p>${esc(r[1])}</p>${r[2].map(a=>`<span class="app">${esc(a[0])} <i>· ${esc(a[1])}</i></span>`).join('')}<p style="margin-top:8px"><span class="badge p">${esc(r[3])}</span></p></div>`).join('');
+$('ready').innerHTML=ready.map(r=>`<article class="card"><span class="badge">Lista para despliegue</span><h3>${esc(r[0])}</h3><p>${esc(r[1])}</p><div class="tech">${esc(r[2])}</div></article>`).join('');
+$('others').innerHTML=others.map(o=>`<li>${esc(o[0])}<span>${esc(o[1])}</span></li>`).join('');
+
+function rank(j,k){return j.k===k?0:j.also===k?1:2}
+function render(k){
+  document.body.dataset.lens=k;
+  document.body.style.setProperty('--acc',col[k]);
+  document.querySelectorAll('#lens a').forEach(a=>a.setAttribute('aria-current',a.dataset.k===k));
+  $('lanes').innerHTML=lanes.map(l=>`<div class="lane${l.on.includes(k)?'':' off'}"><b>${l.n}</b><div class="track">${l.items.map(i=>i.pt?`<div class="seg pt" style="--c:${l.c};left:calc(${pc(i.a).toFixed(2)}% - 6px)" title="${esc(i.t)}"></div>`:`<div class="seg" style="--c:${l.c};left:${pc(i.a).toFixed(2)}%;width:${(pc(i.b)-pc(i.a)).toFixed(2)}%" title="${esc(i.t)}"></div>`).join('')}</div><div class="leg">${l.items.map(i=>`<span style="--c:${l.c}"><i></i>${esc(i.t)}<em>${esc(i.y)}</em></span>`).join('')}</div></div>`).join('');
+  $('summary').textContent=sums[k];
+  const ord=jobs.map((j,i)=>[j,i]).sort((a,b)=>rank(a[0],k)-rank(b[0],k)||a[1]-b[1]).map(x=>x[0]);
+  $('jobs').innerHTML=ord.map(j=>`<article class="job${rank(j,k)===2?' dim':''}"><div class="when">${esc(j.when)}</div><div><h3>${esc(j.role)}</h3><div class="org">${esc(j.org)}</div><ul>${j.pts.map(p=>`<li>${esc(p)}</li>`).join('')}</ul><span class="tag" style="--c:${col[j.k]}">${nm[j.k]}</span>${j.also?`<span class="tag" style="--c:${col[j.also]}">${nm[j.also]}</span>`:''}</div></article>`).join('');
+  const sk=skills.map((s,i)=>[s,i]).sort((a,b)=>(a[0][1]===k?0:1)-(b[0][1]===k?0:1)||a[1]-b[1]).map(x=>x[0]);
+  $('skills').innerHTML=sk.map(s=>`<span class="${s[1]===k?'hot':''}">${esc(s[0])}</span>`).join('');
+}
+function fromHash(){const h=location.hash.slice(1);render(sums[h]?h:'gestion')}
+window.addEventListener('hashchange',fromHash);
+fromHash();
+
+const toast=$('toast');
+$('copy').addEventListener('click',async()=>{
+  let ok=false;
+  try{await navigator.clipboard.writeText($('summary').textContent);ok=true}catch(e){}
+  toast.textContent=ok?'Perfil copiado':'No se pudo copiar; selecciona el texto manualmente';
+  toast.classList.add('on');setTimeout(()=>toast.classList.remove('on'),2200);
+});
+}
+</script>
+</body>
+</html>
